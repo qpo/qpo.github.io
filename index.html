@@ -809,7 +809,7 @@
 </footer>
 
 <script>
-  function setLang(lang) {
+  function setLang(lang, remember) {
     document.documentElement.setAttribute("lang", lang);
     const enBtn = document.getElementById("lang-en");
     const deBtn = document.getElementById("lang-de");
@@ -817,10 +817,10 @@
     deBtn.classList.toggle("active", lang === "de");
     enBtn.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
     deBtn.setAttribute("aria-pressed", lang === "de" ? "true" : "false");
-    try { localStorage.setItem("siteLang", lang); } catch (e) {}
+    if (remember) { try { localStorage.setItem("siteLang", lang); } catch (e) {} }
   }
-  document.getElementById("lang-en").addEventListener("click", () => setLang("en"));
-  document.getElementById("lang-de").addEventListener("click", () => setLang("de"));
+  document.getElementById("lang-en").addEventListener("click", () => setLang("en", true));
+  document.getElementById("lang-de").addEventListener("click", () => setLang("de", true));
   // Init
   let initial = "en";
   try {

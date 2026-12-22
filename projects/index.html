@@ -989,7 +989,8 @@ function renderStats() {
   const totalMonths = filtered.reduce((sum, p) => sum + p.months, 0);
   const industries = new Set(filtered.map(p => p.industry));
   const countries = new Set(filtered.map(p => p.country));
-  const customers = new Set(filtered.filter(p => p.organization !== p.customer).map(p => p.customer));
+  // Anonymous customers have no name: tell them apart by category, industry and country
+  const customers = new Set(filtered.filter(p => p.organization !== p.customer).map(p => p.customer || [p.category, p.industry, p.country].join("|")));
   document.getElementById("stats").innerHTML = `
     <div class="stat"><div class="num">${filtered.length}</div><div class="label">${t("projects")}</div></div>
     <div class="stat"><div class="num">${(totalMonths / 12).toFixed(1)}</div><div class="label">${t("years_fte")}</div></div>
@@ -1387,7 +1388,7 @@ function init() {
 }
 
 
-function setLang(lang) {
+function setLang(lang, remember) {
   currentLang = lang;
   document.documentElement.setAttribute("lang", lang);
   const enBtn = document.getElementById("lang-en");
@@ -1397,11 +1398,11 @@ function setLang(lang) {
   enBtn.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
   deBtn.setAttribute("aria-pressed", lang === "de" ? "true" : "false");
   document.getElementById("search").placeholder = t("search_placeholder");
-  try { localStorage.setItem("siteLang", lang); } catch (e) {}
+  if (remember) { try { localStorage.setItem("siteLang", lang); } catch (e) {} }
   render();
 }
-document.getElementById("lang-en").addEventListener("click", () => setLang("en"));
-document.getElementById("lang-de").addEventListener("click", () => setLang("de"));
+document.getElementById("lang-en").addEventListener("click", () => setLang("en", true));
+document.getElementById("lang-de").addEventListener("click", () => setLang("de", true));
 
 // Init language
 let initialLang = "en";

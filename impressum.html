@@ -219,8 +219,8 @@
     <span data-only-en>Information pursuant to § 5 DDG</span>
     <span data-only-de>Angaben gemäß § 5 DDG</span>
   </h2>
-  <p class="lead" data-only-en>This website is a private, single-person service. The provider responsible for it under the German Digital Services Act (Digitale-Dienste-Gesetz, DDG) is:</p>
-  <p class="lead" data-only-de>Diese Website ist ein privates Ein-Personen-Angebot. Diensteanbieter im Sinne des Digitale-Dienste-Gesetzes (DDG) ist:</p>
+  <p class="lead" data-only-en>This website is my professional online presence, which I run as an individual. The provider responsible for it under the German Digital Services Act (Digitale-Dienste-Gesetz, DDG) is:</p>
+  <p class="lead" data-only-de>Diese Website ist mein beruflicher Internetauftritt, den ich als Einzelperson betreibe. Diensteanbieter im Sinne des Digitale-Dienste-Gesetzes (DDG) ist:</p>
 
   <div class="block">
     <span class="label"><span data-only-en>Provider</span><span data-only-de>Diensteanbieter</span></span>
@@ -299,7 +299,7 @@
 
 <script>
   // --- Language switch (shared with the rest of the site) ---
-  function setLang(lang) {
+  function setLang(lang, remember) {
     document.documentElement.setAttribute("lang", lang);
     var enBtn = document.getElementById("lang-en");
     var deBtn = document.getElementById("lang-de");
@@ -307,10 +307,10 @@
     deBtn.classList.toggle("active", lang === "de");
     enBtn.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
     deBtn.setAttribute("aria-pressed", lang === "de" ? "true" : "false");
-    try { localStorage.setItem("siteLang", lang); } catch (e) {}
+    if (remember) { try { localStorage.setItem("siteLang", lang); } catch (e) {} }
   }
-  document.getElementById("lang-en").addEventListener("click", function () { setLang("en"); });
-  document.getElementById("lang-de").addEventListener("click", function () { setLang("de"); });
+  document.getElementById("lang-en").addEventListener("click", function () { setLang("en", true); });
+  document.getElementById("lang-de").addEventListener("click", function () { setLang("de", true); });
   var initial = "en";
   try {
     var stored = localStorage.getItem("siteLang");

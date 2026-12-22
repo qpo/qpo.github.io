@@ -667,8 +667,9 @@ const PROJECTS = [
   {
     "num": 34,
     "from": "2026-03",
-    "to": "2026-05",
-    "months": 3,
+    "to": "2026-12",
+    "to_projected": "2027-06",
+    "months": 10,
     "industry": "Insurance",
     "level": "Professional",
     "type": "Data/AI Project",
@@ -681,8 +682,7 @@ const PROJECTS = [
     "resp": "Communication, Stakeholder Mgmt",
     "tech": "Python, Domino Data Lab",
     "ref": "yes",
-    "desc_en": "Application-process risk underwriting at a top 5 German insurer: Project lead with a team of three. Integrating credit-bureau scores and additional risk signals (low creditworthiness, pending dunning or insolvency proceedings) into the contract-application flow, with financial-impact modeling and corresponding process adjustments for flagged applicants.",
-    "desc_de": "Risiko-Underwriting im Antragsprozess bei einem Top-5-Versicherer in Deutschland: Projektleitung mit einem Team von drei. Integration von Auskunfteien-Scores (SCHUFA, Experian, CRIF) und weiteren Risiko-Signalen — geringe Bonität, anhängige Mahn- oder Insolvenzverfahren — in den Vertragsantragsprozess, mit Financial-Impact-Modellierung und entsprechenden Prozessanpassungen für markierte Antragsteller:innen.",
-    "to_projected": "2026-12"
+    "desc_en": "Application-process risk underwriting at a top 5 German insurer: Project lead with a team of three. Integrating credit-bureau scores and additional risk signals (low creditworthiness, pending dunning or insolvency proceedings) into the contract-application flow, with financial-impact modeling and corresponding process adjustments for flagged applicants. The work delivered in 2026 already generates €12M+ in annual EBITDA impact, with a significant further increase expected.",
+    "desc_de": "Risiko-Underwriting im Antragsprozess bei einem Top-5-Versicherer in Deutschland: Projektleitung mit einem Team von drei. Integration von Auskunfteien-Scores (SCHUFA, Experian, CRIF) und weiteren Risiko-Signalen — geringe Bonität, anhängige Mahn- oder Insolvenzverfahren — in den Vertragsantragsprozess, mit Financial-Impact-Modellierung und entsprechenden Prozessanpassungen für markierte Antragsteller:innen. Bereits durch die Arbeit in 2026 über 12 Mio. € EBITDA-Impact pro Jahr, mit erwarteter deutlicher weiterer Steigerung."
   }
 ];

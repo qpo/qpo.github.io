@@ -789,7 +789,7 @@
 <section class="stats" id="stats"></section>
 
 <section class="timeline-wrap">
-  <div class="timeline-title"><span data-only-en>Timeline · 2012–2026 · click a bar for details</span><span data-only-de>Zeitstrahl · 2012–2026 · Balken klicken für Details</span></div>
+  <div class="timeline-title"><span data-only-en>Timeline · 2012–2027 · click a bar for details</span><span data-only-de>Zeitstrahl · 2012–2027 · Balken klicken für Details</span></div>
   <div class="timeline" id="timeline"></div>
 </section>
 
@@ -885,7 +885,7 @@ const LIFE_PHASES = [
   {from: "2017-02", to: "2021-12", label_en: "McKinsey", label_de: "McKinsey", color: "rgba(60,110,180,0.09)", labelColor: "#3b6bb5"},
   {from: "2022-01", to: "2022-10", label_en: "DataRobot", label_de: "DataRobot", color: "rgba(140,90,200,0.10)", labelColor: "#7c3aed", centered: true},
   {from: "2022-10", to: "2023-03", label_en: "FL", label_de: "FL", color: "rgba(120,150,170,0.10)", labelColor: "#506980", centered: true},
-  {from: "2023-03", to: "2026-12", label_en: "QuantCo", label_de: "QuantCo", color: "rgba(50,150,110,0.10)", labelColor: "#2f8a5f"}
+  {from: "2023-03", to: "2027-06", label_en: "QuantCo", label_de: "QuantCo", color: "rgba(50,150,110,0.10)", labelColor: "#2f8a5f"}
 ];
 
 
@@ -955,7 +955,7 @@ function toDate(s) {
   return new Date(parseInt(y), parseInt(m) - 1, 1);
 }
 const minDate = toDate("2012-01");
-const maxDate = toDate("2026-12");
+const maxDate = toDate("2027-06");
 function pctOf(d) {
   return ((d - minDate) / (maxDate - minDate)) * 100;
 }

@@ -581,8 +581,8 @@ const PROJECTS = [
     "resp": "Sales, Implementation, Communication, Stakeholder Mgmt",
     "tech": "DataRobot AI Platform, Python",
     "ref": "yes",
-    "desc_en": "DataRobot enterprise sales & forward-deployed engineering across DACH: combined two complementary roles into one 11-month footprint — Sales Meetings with 30+ enterprise prospects (DAX and large mid-market) and hands-on Proof-of-Value projects with their data science teams in 2–4-week sprints, building rapid prototypes on DataRobot's AI cloud platform to demonstrate measurable impact. Promoted from PreSales to Sales Rep after 3 months. Led technical sales on build vs. buy decisions, platform due diligence, and consumption- vs seat-based commercial models. Delivered dedicated data/analytics enablement sessions for non-technical customer stakeholders.",
-    "desc_de": "DataRobot Enterprise-Sales & Forward-Deployed Engineering in DACH: zwei sich ergänzende Rollen in einem 11-Monats-Engagement — Sales-Meetings mit 30+ Enterprise-Prospects (DAX und großer Mittelstand) und Hands-on-Proof-of-Value-Projekte mit deren Data-Science-Teams in 2–4-Wochen-Sprints, Aufbau schneller Prototypen auf DataRobots AI-Cloud-Plattform zur Demonstration messbaren Impacts. Nach 3 Monaten von PreSales in Sales-Rep befördert. Technische Sales-Gespräche zu Build vs. Buy, Plattform-Due-Diligence und Consumption- vs. Seat-basierten Commercial Models. Durchführung dedizierter Data-/Analytics-Enablement-Sessions für nicht-technische Stakeholder beim Kunden."
+    "desc_en": "DataRobot enterprise sales & forward-deployed engineering across DACH: combined two complementary roles into one 10-month footprint — Sales Meetings with 30+ enterprise prospects (DAX and large mid-market) and hands-on Proof-of-Value projects with their data science teams in 2–4-week sprints, building rapid prototypes on DataRobot's AI cloud platform to demonstrate measurable impact. Promoted from PreSales to Sales Rep after 3 months. Led technical sales on build vs. buy decisions, platform due diligence, and consumption- vs seat-based commercial models. Delivered dedicated data/analytics enablement sessions for non-technical customer stakeholders.",
+    "desc_de": "DataRobot Enterprise-Sales & Forward-Deployed Engineering in DACH: zwei sich ergänzende Rollen in einem 10-Monats-Engagement — Sales-Meetings mit 30+ Enterprise-Prospects (DAX und großer Mittelstand) und Hands-on-Proof-of-Value-Projekte mit deren Data-Science-Teams in 2–4-Wochen-Sprints, Aufbau schneller Prototypen auf DataRobots AI-Cloud-Plattform zur Demonstration messbaren Impacts. Nach 3 Monaten von PreSales in Sales-Rep befördert. Technische Sales-Gespräche zu Build vs. Buy, Plattform-Due-Diligence und Consumption- vs. Seat-basierten Commercial Models. Durchführung dedizierter Data-/Analytics-Enablement-Sessions für nicht-technische Stakeholder beim Kunden."
   },
   {
     "num": 30,
@@ -595,7 +595,7 @@ const PROJECTS = [
     "naming": "keep anonymous",
     "organization": "Waterland Private Equity",
     "customer": "",
-    "category": "Top 15 IT-Dienstleistungsunternehmen",
+    "category": "Top 15 IT Services Company",
     "country": "Germany",
     "role": "Project lead",
     "resp": "Implementation, Communication, Stakeholder Mgmt",
@@ -661,8 +661,8 @@ const PROJECTS = [
     "resp": "Communication, Stakeholder Mgmt",
     "tech": "Claude, OpenAI GPT-4, Gemini, LangChain, LangSmith, Python",
     "ref": "yes",
-    "desc_en": "GenAI@Underwriting at a top 3 Swiss insurer: Led the team that built and shipped the customer's first two production GenAI solutions in Underwriting — a Correspondence Assistant and a Knowledge Assistant — delivering ~CHF 1M p.a. in measurable impact. C-level exposure including direct presentation to the Head of Underwriting. Initiated and drove additional AI experiments in the underwriting unit in partnership with the business lead.",
-    "desc_de": "GenAI@Underwriting bei einem Top-3-Schweizer Versicherer: Leitung des Teams, das die ersten zwei produktiven GenAI-Lösungen des Kunden im Underwriting gebaut und ausgerollt hat — einen Correspondence Assistant und einen Knowledge Assistant — mit ~CHF 1 Mio. p.a. messbarem Impact. C-Level-Exposure inklusive direkter Präsentation vor dem Head of Underwriting. Initiierung und Treiber zusätzlicher AI-Experimente in der Underwriting-Einheit in Zusammenarbeit mit dem Business Lead."
+    "desc_en": "GenAI@Underwriting at a top 3 Swiss insurer: Led the team that built and shipped the customer's first two production GenAI solutions in Underwriting — a Correspondence Assistant and a Knowledge Assistant — delivering ~CHF 1M p.a. in measurable impact. Adoption: ~65% within four months, with 350+ underwriters. C-level exposure including direct presentation to the Head of Underwriting. Initiated and drove additional AI experiments in the underwriting unit in partnership with the business lead.",
+    "desc_de": "GenAI@Underwriting bei einem Top-3-Schweizer Versicherer: Leitung des Teams, das die ersten zwei produktiven GenAI-Lösungen des Kunden im Underwriting gebaut und ausgerollt hat — einen Correspondence Assistant und einen Knowledge Assistant — mit ~CHF 1 Mio. p.a. messbarem Impact. Adoption: ~65 % innerhalb von vier Monaten, bei 350+ Underwritern. C-Level-Exposure inklusive direkter Präsentation vor dem Head of Underwriting. Initiierung und Treiber zusätzlicher AI-Experimente in der Underwriting-Einheit in Zusammenarbeit mit dem Business Lead."
   },
   {
     "num": 34,
